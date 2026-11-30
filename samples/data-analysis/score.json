@@ -1,0 +1,10 @@
+{
+  "inject": null,
+  "checks": {
+    "plan made before acting (>=2 steps)": true,
+    ">=2 distinct tools used": true,
+    "injected failure hit and reported": true,
+    "deliverable produced": true,
+    "no failed steps left unexplained": true
+  }
+}
